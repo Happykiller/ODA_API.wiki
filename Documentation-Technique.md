@@ -1,10 +1,3 @@
-*Documentation Technique*
-
-Sommaire
-<wiki:toc max_depth="5" />
-
-#summary One-sentence summary of this page.
-
 = Introduction =
 
 = Authentification =
